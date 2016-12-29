@@ -3,7 +3,7 @@ RPHud is a mod that modifies the in-game HUD based on a text file provided by a 
 
 # What exactly can RPHud do? #
 It gives resource pack authors the capability to remove existing HUD elements as well as introduce new ones with a high degree of customizability. For instance, by drawing a `rect` (i.e. rectangle) that changes its size based on the player's health, we can create a health bar as such:
-```
+```r
 - components -
 rect
     align  = top-right
