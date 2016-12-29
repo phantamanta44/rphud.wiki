@@ -35,13 +35,13 @@ A value of either true or false.
 bool_property = true
 
 # Property takes on a value of true
-bool_property = true
+bool_property = yes
 
-# Property takes on a value of true
-bool_property = true
+# Property takes on a value of false
+bool_property = false
 
-# Property takes on a value of true
-bool_property = true
+# Property takes on a value of false
+bool_property = disabled
 ```
 
 ### Text ###
