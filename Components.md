@@ -84,3 +84,6 @@ Properties:
 * `datamax`, of type `decimal` - The maximum value for the `data` expression.
 * `count`, of type `integer` - The number of icons to draw.
 * `spacing`, of type `integer` - The number of spaces to draw between each icon.
+
+# Rendering Under HUD #
+Additionally, all components support a boolean property called `underhud`, which tells RPHud to render the element underneath the vanilla HUD elements. It defaults to false, but it might be useful to enable this in some cases (such as when drawing blood splatter; you don't want it to cover up important stuff like the hotbar).
