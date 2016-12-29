@@ -1,0 +1,6 @@
+* [Introduction](https://github.com/phantamanta44/rphud/wiki)
+* [Creating a Resource Pack](https://github.com/phantamanta44/rphud/wiki/Creating-a-Resource-Pack)
+* [The RPHud Language](https://github.com/phantamanta44/rphud/wiki/The-RPHud-Language)
+  * [Expressions](https://github.com/phantamanta44/rphud/wiki/Expressions)
+  * [Types](https://github.com/phantamanta44/rphud/wiki/Types)
+  * [Components](https://github.com/phantamanta44/rphud/wiki/Components)
