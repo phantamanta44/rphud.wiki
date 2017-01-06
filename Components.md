@@ -87,3 +87,18 @@ Properties:
 
 # Rendering Under HUD #
 Additionally, all components support a boolean property called `underhud`, which tells RPHud to render the element underneath the vanilla HUD elements. It defaults to false, but it might be useful to enable this in some cases (such as when drawing blood splatter; you don't want it to cover up important stuff like the hotbar).
+
+# Stopping a Component from Rendering #
+All components also support a decimal property called `renderif`, which tells RPHud to not render the given component if the property evaluates to (or reasonably close to) zero. For example, if I want a rectangle to only be drawn if the player is at less than 50% health, it can be done like this:
+```r
+- components -
+rect
+    x        = 0
+    y        = 0
+    width    = 24
+    height   = 24
+    colour   = rgb(255, 0, 0)
+    # Only render if hp is less than or equal to (hpmax / 2)
+    renderif = lte(hp, hpmax / 2)
+end
+```
