@@ -53,6 +53,9 @@ As can be seen, expressions have a lot of mathematical flexibility which can be 
 * `deg2rad(x)` - Converts `x` from degrees to radians.
 * `rad2deg(x)` - Converts `x` from radians to degrees.
 * `itemcount(id, meta)` - Counts the number of an item present in the player's inventory.
+* `potactive(id)` - Checks if the player has a potion effect active.
+* `pottime(id)` - Gets the remaining ticks of a potion effect, or -1 if the player doesn't have the effect.
+* `potlevel(id)` - Gets the potion level of a potion effect, or -1 if the player doesn't have the effect.
 
 It's important to note that trigonometric functions operate on radians rather than degrees. Functions that return a boolean (true or false) value return either a one or a zero if the statement if true or false, respectively.
 
