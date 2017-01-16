@@ -1,5 +1,5 @@
 # Creating an RPHud-Compatible Pack #
-To make your pack RPHud-compatible, you must have a file called `rphud.txt` in the folder `assets/rphud/rphud.txt`. When you reload the resource pack, RPHud will search for the `rphud.txt` file and run the code contained therein.
+To make your pack RPHud-compatible, you must have a file called `main.rphud` in the folder `assets/rphud/main.rphud`. When you reload the resource pack, RPHud will search for the `main.rphud` file and run the code contained therein.
 
 # Testing Your Pack #
 After you've created a pack, you can test it easily by just equipping it in-game with RPHud installed. However, for the purpose of debugging your pack more effectively, I suggest the following:
