@@ -31,8 +31,10 @@ The cancels section tells RPHud which vanilla HUD elements to disable. Each elem
 ```r
 - cancels -
 health
-food
+food = gt(food, 19)
 ```
+Conditional cancels are also possible by using the syntax `element = condition`. The condition is evaluated to test whether the element should be cancelled or not - nonzero numbers cause cancellation while zero retains the element.
+
 The available elements to be disabled are as follows:
 * `all` - All HUD elements
 * `helmet` - The pumpkin helmet overlay
