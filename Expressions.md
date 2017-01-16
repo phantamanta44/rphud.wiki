@@ -50,6 +50,7 @@ As can be seen, expressions have a lot of mathematical flexibility which can be 
 * `gte(a, b)` - Checks if `a` is greater than or equal to `b`.
 * `eq(a, b)` - Checks if `a` is equal to `b`.
 * `ne(a, b)` - Checks if `a` is not equal to `b`.
+* `xor(a, b)` - Calculates bitwise XOR (`a ^ b`).
 * `deg2rad(x)` - Converts `x` from degrees to radians.
 * `rad2deg(x)` - Converts `x` from radians to degrees.
 * `itemcount(id, meta)` - Counts the number of an item present in the player's inventory.
@@ -74,6 +75,8 @@ It's important to note that trigonometric functions operate on radians rather th
 * `level` - The player's XP level.
 * `score` - The player's score, whatever that may mean.
 * `x`, `y`, `z` - The player's current coordinates.
+* `vel_x`, `vel_y`, `vel_z` - The player's current speed along each axis.
+* `sneaking`, `sprinting` - The player's current control state. Take on values of `1` and `0` for "on" and "off", respectively.
 * `pitch` - The player's angle of depression/elevation from the horizontal, in degrees.
 * `yaw` - The player's yaw. It's recommended you use `angle` for calculations instead.
 * `angle` - The player's facing direction, increasing counterclockwise from zero at east. Expressed in degrees.
