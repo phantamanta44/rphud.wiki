@@ -83,3 +83,6 @@ It's important to note that trigonometric functions operate on radians rather th
 * `food` - The player's current food level.
 * `food_max` - The player's maximum food level.
 * `sat` - The player's saturation.
+* `held_item` - The currently held item's ID, or 0 if none exists.
+* `held_meta` - The currently held item's meta, or 0 if none exists.
+* `held_count` - The currently held itemstack's size.
