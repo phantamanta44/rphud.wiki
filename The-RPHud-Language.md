@@ -98,8 +98,8 @@ As can be seen, properties consist of an opening tag, followed by one or more pr
 The imports section tells RPHud to read another script file, as such:
 ```r
 - imports -
-other_code.txt
-more_other_code.txt
-code/code_in_subfolder.txt
+other_code.rphud
+more_other_code.rphud
+code/code_in_subfolder.rphud
 ```
-The provided script files should be placed under the `assets/rphud` folder, next to the original `rphud.txt` file.
+The provided script files should be placed under the `assets/rphud` folder, next to the original `main.rphud` file.
