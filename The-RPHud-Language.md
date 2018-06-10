@@ -30,7 +30,9 @@ Comments allow you to annotate your code. They're denoted by a `#` symbol at the
 The cancels section tells RPHud which vanilla HUD elements to disable. Each element type goes on its own line, as such:
 ```r
 - cancels -
+# Hides the health bar
 health
+# Hides the hunger bar when it's full
 food = gt(food, 19)
 ```
 Conditional cancels are also possible by using the syntax `element = condition`. The condition is evaluated to test whether the element should be cancelled or not - nonzero numbers cause cancellation while zero retains the element.
